@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Grove Street Families Application</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+    <header>
+        <img src="images/logo.png" class="logo">
+        <h1>Grove Street Families</h1>
+        <p>Grove Street 4 Life</p>
+        <div class="mobile-menu" onclick="toggleMenu()">☰</div>
+        <nav class="nav-links">
+            <a href="#form-section">Apply</a>
+            <a href="#gallery">Gallery</a>
+        </nav>
+    </header>
+
+    <section class="form-section" id="form-section">
+        <h2>Gang Application</h2>
+        <form id="gangForm">
+            <label>Name:</label>
+            <input type="text" name="name" required>
+
+            <label>Age:</label>
+            <input type="number" name="age" required>
+
+            <label>Discord:</label>
+            <input type="text" name="discord" required>
+
+            <label>Why do you want to join?</label>
+            <textarea name="reason" required></textarea>
+
+            <label>Upload your picture:</label>
+            <input type="file" name="image" accept="image/*">
+
+            <button type="submit">Apply</button>
+        </form>
+    </section>
+
+    <section class="gallery" id="gallery">
+        <h2>Gang Gallery</h2>
+        <div class="images">
+            <img src="images/img1.jpg" alt="">
+            <img src="images/img2.jpg" alt="">
+            <img src="images/img3.jpg" alt="">
+        </div>
+    </section>
+
+<script src="script.js"></script>
+</body>
+</html>
